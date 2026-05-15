@@ -1,0 +1,61 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null",
+    "masterData": {
+      "karnataka": {
+        ".read": true,
+        ".write": "root.child('users').child(auth.token.phone_number).child('role').val() == 'ADMIN'"
+      }
+    },
+    "reports": {
+      ".indexOn": ["reporterId", "gramPanchayatKey", "panchayatKey", "assignedDriverId"],
+      "$reportId": {
+        ".read": "data.child('reporterId').val() == root.child('userAuth').child(auth.uid).val() || data.child('gramPanchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('gramPanchayatKey').val() || data.child('panchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('panchayatKey').val()",
+        ".write": "auth != null"
+      }
+    },
+    "assignments": {
+      ".indexOn": ["driverId", "gramPanchayatKey", "panchayatKey"],
+      "$assignmentId": {
+        ".read": "data.child('driverId').val() == root.child('userAuth').child(auth.uid).val() || data.child('gramPanchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('gramPanchayatKey').val() || data.child('panchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('panchayatKey').val()",
+        ".write": "auth != null"
+      }
+    },
+    "users": {
+      ".indexOn": ["gramPanchayatKey", "panchayatKey", "role", "status"],
+      "$userId": {
+        ".read": "$userId == root.child('userAuth').child(auth.uid).val() || data.child('gramPanchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('gramPanchayatKey').val() || data.child('panchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('panchayatKey').val()",
+        ".write": "$userId == root.child('userAuth').child(auth.uid).val() || root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('role').val() == 'ADMIN'"
+      }
+    },
+    "peopleNotifications": {
+      ".indexOn": ["userId", "role", "gramPanchayatKey", "panchayatKey"],
+      "$notificationId": {
+        ".read": "data.child('userId').val() == root.child('userAuth').child(auth.uid).val()",
+        ".write": "auth != null"
+      }
+    },
+    "adminNotifications": {
+      ".indexOn": ["userId", "role", "gramPanchayatKey", "panchayatKey"],
+      "$notificationId": {
+        ".read": "root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('role').val() == 'ADMIN' && data.child('gramPanchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('gramPanchayatKey').val()",
+        ".write": "auth != null"
+      }
+    },
+    "workerNotifications": {
+      ".indexOn": ["userId", "role", "gramPanchayatKey", "panchayatKey"],
+      "$notificationId": {
+        ".read": "data.child('userId').val() == root.child('userAuth').child(auth.uid).val()",
+        ".write": "auth != null"
+      }
+    },
+    "notifications": {
+      ".indexOn": ["userId", "role", "gramPanchayatKey", "panchayatKey"],
+      "$notificationId": {
+        ".read": "data.child('userId').val() == '' || data.child('userId').val() == root.child('userAuth').child(auth.uid).val() || data.child('gramPanchayatKey').val() == root.child('users').child(root.child('userAuth').child(auth.uid).val()).child('gramPanchayatKey').val()",
+        ".write": "auth != null"
+      }
+    }
+  }
+}

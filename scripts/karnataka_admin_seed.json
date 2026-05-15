@@ -1,0 +1,85 @@
+{
+  "source": "Gram Waste Tracker Karnataka hierarchy seed. District/taluk base is embedded in the app. Hobli and Gram Panchayat data should be replaced with the official Nadakacheri/RDPR export during statewide rollout. This seed includes the Davanagere/Harihar/Myduru path and Harihar Gram Panchayat names used by the current production flow.",
+  "districts": [
+    {
+      "id": "davanagere",
+      "name": "Davanagere",
+      "taluks": [
+        {
+          "id": "davanagere_harihar",
+          "name": "Harihar",
+          "districtId": "davanagere",
+          "hoblis": [
+            {
+              "id": "davanagere_harihar_myduru_hobli",
+              "name": "Myduru Hobli",
+              "talukId": "davanagere_harihar",
+              "gramPanchayats": ["Myduru"]
+            },
+            {
+              "id": "davanagere_harihar_harihar_hobli",
+              "name": "Harihar Hobli",
+              "talukId": "davanagere_harihar",
+              "gramPanchayats": [
+                "Bannikodu",
+                "Belludi",
+                "Devarabelakere",
+                "Guttur",
+                "Halivana",
+                "Hanagavadi",
+                "Haralahalli",
+                "Jigali",
+                "Kadaranayakanahalli",
+                "Kondajji",
+                "Kokkanur",
+                "Kumbalur",
+                "Kunibelekere",
+                "Nandigavi",
+                "Rajanahalli",
+                "Sarati",
+                "Ukkadagathri",
+                "Vasana",
+                "Yelavatti",
+                "Yelehole"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collections": {
+    "districts": [
+      {
+        "id": "davanagere",
+        "name": "Davanagere"
+      }
+    ],
+    "taluks": [
+      {
+        "id": "davanagere_harihar",
+        "name": "Harihar",
+        "districtId": "davanagere"
+      }
+    ],
+    "hoblis": [
+      {
+        "id": "davanagere_harihar_myduru_hobli",
+        "name": "Myduru Hobli",
+        "talukId": "davanagere_harihar"
+      },
+      {
+        "id": "davanagere_harihar_harihar_hobli",
+        "name": "Harihar Hobli",
+        "talukId": "davanagere_harihar"
+      }
+    ],
+    "gramPanchayats": [
+      {
+        "id": "davanagere_harihar_myduru_hobli_myduru",
+        "name": "Myduru",
+        "hobliId": "davanagere_harihar_myduru_hobli"
+      }
+    ]
+  }
+}

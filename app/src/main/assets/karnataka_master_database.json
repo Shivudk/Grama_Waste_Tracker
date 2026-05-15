@@ -1,0 +1,3846 @@
+{
+  "state": "Karnataka",
+  "totalDistricts": 32,
+  "totalGramPanchayats_estimated": 5950,
+  "districts": [
+    {
+      "districtName": "Bagalkote",
+      "taluks": [
+        {
+          "talukName": "Badami",
+          "hoblis": [
+            "Guledgudda",
+            "Kasaba",
+            "Kerur"
+          ],
+          "gramPanchayats": [
+            "Adagal",
+            "Anawal",
+            "Belur",
+            "Cholachagudda",
+            "Fakirbudihal",
+            "Halkurki",
+            "Hansanur",
+            "Jalihal",
+            "Kagalgomb",
+            "Kainkatti",
+            "Kataraki",
+            "Kendur",
+            "Khyad",
+            "Kittali",
+            "Layadagundi",
+            "Mangalagudda",
+            "Mutalageri",
+            "Naganathakolla",
+            "Nandikeshwara",
+            "Neelagunda",
+            "Pattadakal"
+          ]
+        },
+        {
+          "talukName": "Bagalkote",
+          "hoblis": [
+            "Kaladgi",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Bennur",
+            "Bevoor",
+            "Bhagavati",
+            "Bhairamatti",
+            "Chikkanagal",
+            "Devaranavadgi",
+            "Gaddanakeri",
+            "Hallur",
+            "Kaladgi",
+            "Mural",
+            "Murnur",
+            "Niralkeri",
+            "Sikkeri",
+            "Sitimani",
+            "Tulasigeri"
+          ]
+        },
+        {
+          "talukName": "Bilgi",
+          "hoblis": [
+            "Anagawadi",
+            "Bilgi"
+          ],
+          "gramPanchayats": [
+            "Arakeri",
+            "Badagandi",
+            "Bisaladinni",
+            "Galagali",
+            "Girisagara",
+            "Giriyala",
+            "Herakal",
+            "Kandagal",
+            "Korti",
+            "Kundaragi",
+            "Rolli"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Ballari",
+      "taluks": [
+        {
+          "talukName": "Ballari",
+          "hoblis": [
+            "Kasaba",
+            "Kurugodu",
+            "Rupanagudi"
+          ],
+          "gramPanchayats": [
+            "Asundi",
+            "Bandihatti",
+            "Belagal",
+            "Chellagurki",
+            "Halakundi",
+            "Kakkabevinahalli",
+            "Kolur",
+            "Korlagundi",
+            "Moka",
+            "Rupanagudi",
+            "Sanganakallu",
+            "Sidiginamola",
+            "Sindigeri",
+            "Yalpi"
+          ]
+        },
+        {
+          "talukName": "Sandur",
+          "hoblis": [
+            "Chornur",
+            "Sandur",
+            "Toranagallu"
+          ],
+          "gramPanchayats": [
+            "Bandinayakanahalli",
+            "Chornur",
+            "Daroji",
+            "Gollarahalli",
+            "Kurekuppa",
+            "Nandihalli",
+            "Sushilanagar",
+            "Toranagallu",
+            "Yeshwanthanagar"
+          ]
+        }
+      ]
+    },
+          
+    {
+      "districtName": "Belagavi",
+      "taluks": [
+        {
+          "talukName": "Athani",
+          "hoblis": [
+            "Anantapur",
+            "Athani",
+            "Kagwad",
+            "Telasang"
+          ],
+          "gramPanchayats": [
+            "Aigali",
+            "Ainapur",
+            "Athani Rural",
+            "Badachi",
+            "Badagi",
+            "Balligeri",
+            "Chikkatti",
+            "Darur",
+            "Gundewadi",
+            "Halyal",
+            "Kagwad",
+            "Kokatnur",
+            "Kusnal",
+            "Mangasuli",
+            "Mole",
+            "Satti",
+            "Savadi",
+            "Shegunashi",
+            "Shirur",
+            "Telasang",
+            "Ugar Khurd",
+            "Yallalingwadi"
+          ]
+        },
+        {
+          "talukName": "Bailhongal",
+          "hoblis": [
+            "Bailhongal",
+            "Kittur",
+            "Nesargi"
+          ],
+          "gramPanchayats": [
+            "Ambadgatti",
+            "Aminbhavi",
+            "Bailhongal Rural",
+            "Bailwad",
+            "Belawadi",
+            "Chikkabagewadi",
+            "Devalapur",
+            "Doddawad",
+            "Hannikeri",
+            "Kittur",
+            "M K Hubli",
+            "Muragod",
+            "Nesargi",
+            "Sampgaon",
+            "Turamari",
+            "Vakkund"
+          ]
+        },
+        {
+          "talukName": "Belagavi",
+          "hoblis": [
+            "Hirebagewadi",
+            "Kakati",
+            "Kasaba",
+            "Uchagaon"
+          ],
+          "gramPanchayats": [
+            "Alarwad",
+            "Ashtage",
+            "Bachi",
+            "Balekundri",
+            "Bambarge",
+            "Bastawad",
+            "Bekkinakeri",
+            "Belagundi",
+            "Benakanahalli",
+            "Bhindisgeri",
+            "Chandgad",
+            "Desur",
+            "Gojage",
+            "Halaga",
+            "Hindalga",
+            "Hirebagewadi",
+            "Honaga",
+            "Kakati",
+            "Kallehol",
+            "Kangrali",
+            "Karadige",
+            "Kednur",
+            "Khandal",
+            "Kudachi",
+            "Mache",
+            "Mandoli",
+            "Mutge",
+            "Navage",
+            "Peeranwadi",
+            "Sambra",
+            "Sulebhavi",
+            "Uchagaon",
+            "Yellur",
+            "Zadshapur"
+          ]
+        },
+        {
+          "talukName": "Chikodi",
+          "hoblis": [
+            "Chikodi",
+            "Eksamba",
+            "Sadalga"
+          ],
+          "gramPanchayats": [
+            "Ankali",
+            "Bedakihal",
+            "Borgaon",
+            "Chikodi Rural",
+            "Eksamba",
+            "Hirekudi",
+            "Jainapur",
+            "Kabbur",
+            "Khadaklat",
+            "Kothali",
+            "Manjari",
+            "Nainglaj",
+            "Nipani Rural",
+            "Sadalga",
+            "Umarani",
+            "Yadur"
+          ]
+        },
+        {
+          "talukName": "Gokak",
+          "hoblis": [
+            "Arbhavi",
+            "Gokak",
+            "Kaujalagi"
+          ],
+          "gramPanchayats": [
+            "Arbhavi",
+            "Benachinmardi",
+            "Dhavaleshwar",
+            "Ghataprabha",
+            "Gokak Rural",
+            "Kalliguddi",
+            "Kaujalagi",
+            "Konnur",
+            "Koujalagi",
+            "Mudalagi",
+            "Naganur",
+            "Shigihalli",
+            "Tavag",
+            "Yadwad"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Bengaluru Rural",
+      "taluks": [
+        {
+          "talukName": "Devanahalli",
+          "hoblis": [
+            "Channarayapatna",
+            "Kasaba",
+            "Kundana",
+            "Nandi",
+            "Vijayapura"
+          ],
+          "gramPanchayats": [
+            "Ardeshahalli",
+            "Bidalur",
+            "Bijjawara",
+            "Boodigere",
+            "Bullalli",
+            "Channarayapatna",
+            "Doddasanne",
+            "Gundagallu",
+            "Haliyur",
+            "Jalige",
+            "Kannamangala",
+            "Karamangala",
+            "Koramanagala",
+            "Kundana",
+            "Vishweshwarapura"
+          ]
+        },
+        {
+          "talukName": "Dodballapur",
+          "hoblis": [
+            "Doddabelavangala",
+            "Kasaba",
+            "Madhure",
+            "Sasalu",
+            "Thubagere"
+          ],
+          "gramPanchayats": [
+            "Aroodi",
+            "Bhagavathi",
+            "Chikkatubagere",
+            "Doddabelavangala",
+            "Doddathumakuru",
+            "Gollahalli",
+            "Hadonahalli",
+            "Hulibele",
+            "Kadanur",
+            "Kanasavadi",
+            "Madure",
+            "Melekote",
+            "Sasalu",
+            "Tubagere"
+          ]
+        },
+        {
+          "talukName": "Hoskote",
+          "hoblis": [
+            "Anugondanahalli",
+            "Jadigenahalli",
+            "Kasaba",
+            "Nandagudi",
+            "Sulibele"
+          ],
+          "gramPanchayats": [
+            "Anugondanahalli",
+            "Bettahalasuru",
+            "Doddagattiganabbe",
+            "Esthuri",
+            "Gidapanahalli",
+            "Haluvalu",
+            "Hethal",
+            "Jadigenahalli",
+            "Kalkunte",
+            "Mugabal",
+            "Nandagudi",
+            "Shivanapura",
+            "Sulibele",
+            "Thavarekere",
+            "Vagta"
+          ]
+        },
+        {
+          "talukName": "Nelamangala",
+          "hoblis": [
+            "Kasaba",
+            "Soladevanahalli",
+            "Sompura",
+            "Thyamagondlu"
+          ],
+          "gramPanchayats": [
+            "Arishinakunte",
+            "Bairegowdanahalli",
+            "Baragur",
+            "Basavanahalli",
+            "Billanakote",
+            "Budihal",
+            "Dasanapura",
+            "Heggunda",
+            "Kambalu",
+            "Kuluvanahalli",
+            "Madanayakanahalli",
+            "Makenahalli",
+            "Nidavanda",
+            "Sompura",
+            "T. Begur",
+            "Thyamagondlu"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Bengaluru Urban",
+      "taluks": [
+        {
+          "talukName": "Anekal",
+          "hoblis": [
+            "Attibele",
+            "Chandapura",
+            "Jigani",
+            "Kasaba",
+            "Sarjapura"
+          ],
+          "gramPanchayats": [
+            "Anekal Rural",
+            "Bannerghatta",
+            "Bukkasagara",
+            "Byagadadenahalli",
+            "Dommasandra",
+            "Handenahalli",
+            "Hennagara",
+            "Hulimangala",
+            "Indlavadi",
+            "Kallabalu",
+            "Kammagondanahalli",
+            "Karpuru",
+            "Kugur",
+            "Mantaspa",
+            "Mayasandra",
+            "Mugalur",
+            "Muthanallur",
+            "Neralur",
+            "Ragihalli",
+            "Ramanayakanahalli",
+            "Samandur",
+            "Sarjapura",
+            "Shivanahalli",
+            "Suragajakkanahalli",
+            "Thammanayakanahalli",
+            "Vanakanahalli",
+            "Yamaduru"
+          ]
+        },
+        {
+          "talukName": "Bangalore East",
+          "hoblis": [
+            "Avalahalli",
+            "Bidarahalli",
+            "K.R. Puram",
+            "Varthur"
+          ],
+          "gramPanchayats": [
+            "Avalahalli",
+            "Bidarahalli",
+            "Cheemasandra",
+            "Huskur",
+            "Kannamangala",
+            "Kithaganur",
+            "Mandur"
+          ]
+        },
+        {
+          "talukName": "Bangalore North",
+          "hoblis": [
+            "Dasanapura",
+            "Hesaraghatta",
+            "Jala",
+            "Kasaba",
+            "Yeshwanthpura"
+          ],
+          "gramPanchayats": [
+            "Hesaraghatta",
+            "Hurulichikanahalli",
+            "Kuduregere",
+            "Marenahalli",
+            "Ravathanahalli",
+            "Shivakote",
+            "Sondekoppa"
+          ]
+        },
+        {
+          "talukName": "Bangalore South",
+          "hoblis": [
+            "Begur",
+            "Kaggalipura",
+            "Kasaba",
+            "Kengeri",
+            "Tavarekere",
+            "Uttarahalli"
+          ],
+          "gramPanchayats": [
+            "Agara",
+            "Gollahalli",
+            "Kaggalipura",
+            "Kumbalgodu",
+            "Ramohalli",
+            "Somanahalli",
+            "Sulahalli",
+            "Taralu"
+          ]
+        },
+        {
+          "talukName": "Yelahanka",
+          "hoblis": [
+            "Jala",
+            "Yelahanka"
+          ],
+          "gramPanchayats": [
+            "Bagalur",
+            "Bettahalasur",
+            "Hunasamaranahalli",
+            "Jala",
+            "Kadiganahalli",
+            "Kannamangala",
+            "Kudlu",
+            "Maranayakanahalli",
+            "Sathanur",
+            "Singahalli"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Bidar",
+      "taluks": [
+        {
+          "talukName": "Aurad",
+          "hoblis": [
+            "Aurad",
+            "Santpur",
+            "Thana Kushnoor"
+          ],
+          "gramPanchayats": [
+            "Aurad Rural",
+            "Bhandakumta",
+            "Chintaki",
+            "Dapka",
+            "Eklaspur",
+            "Hakyala",
+            "Kamalnagar",
+            "Khed",
+            "Mudhool",
+            "Santpur",
+            "Thana Kushnoor",
+            "Wadgaon"
+          ]
+        },
+        {
+          "talukName": "Basavakalyan",
+          "hoblis": [
+            "Basavakalyan",
+            "Mudbi",
+            "Rajeshwar"
+          ],
+          "gramPanchayats": [
+            "Bettabalakunda",
+            "Gortta",
+            "Harkood",
+            "Hulsoor",
+            "Kittur",
+            "Matala",
+            "Morkhandi",
+            "Mudbi",
+            "Narayanapur",
+            "Rajeshwar",
+            "Sastapur",
+            "Umapur"
+          ]
+        },
+        {
+          "talukName": "Bhalki",
+          "hoblis": [
+            "Bhalki",
+            "Hulsoor",
+            "Khatak Chincholi"
+          ],
+          "gramPanchayats": [
+            "Ambesangavi",
+            "Bhatambra",
+            "Dawargaon",
+            "Dongapur",
+            "Gour",
+            "Halhalli",
+            "Khatak Chincholi",
+            "Kureshoor",
+            "Lanjwada",
+            "Mehkar",
+            "Nittur",
+            "Saigaon"
+          ]
+        },
+        {
+          "talukName": "Bidar",
+          "hoblis": [
+            "Bagdal",
+            "Chidri",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Aliabad",
+            "Andoora",
+            "Ashtoor",
+            "Bagdal",
+            "Bakarandi",
+            "Chillergi",
+            "Dakulkhi",
+            "Hokrana",
+            "Kamthana",
+            "Kaplapur",
+            "Malegaon",
+            "Markhal",
+            "Mustapur",
+            "Nidvanda",
+            "Shamthabad",
+            "Srimandal"
+          ]
+        },
+        {
+          "talukName": "Humnabad",
+          "hoblis": [
+            "Chitgoppa",
+            "Hallikhed",
+            "Humnabad"
+          ],
+          "gramPanchayats": [
+            "Bemalkheda",
+            "Chandankera",
+            "Dakargi",
+            "Dubalgundi",
+            "Ghatboral",
+            "Hallikhed B",
+            "Hudgi",
+            "Kallahangarga",
+            "Mutangi",
+            "Nirna",
+            "Sindagi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Chamarajanagar",
+      "taluks": [
+        {
+          "talukName": "Chamarajanagar",
+          "hoblis": [
+            "Chandakavadi",
+            "Haradanahalli",
+            "Kasaba",
+            "Santhemarahalli"
+          ],
+          "gramPanchayats": [
+            "Amachavadi",
+            "Badanaguppe",
+            "Bhogapura",
+            "Bisalavadi",
+            "Chamarajanagar Rural",
+            "Chandakavadi",
+            "Demahalli",
+            "Haradanahalli",
+            "Honnuru",
+            "Kuderu",
+            "Mangala",
+            "Santhemarahalli",
+            "Udigala",
+            "Venkataiyanachatra"
+          ]
+        },
+        {
+          "talukName": "Gundlupet",
+          "hoblis": [
+            "Begur",
+            "Hangala",
+            "Kasaba",
+            "Terakanambi"
+          ],
+          "gramPanchayats": [
+            "Bannitalapura",
+            "Baragi",
+            "Begur",
+            "Bheemanabeedu",
+            "Bommalapura",
+            "Gundlupet Rural",
+            "Hangala",
+            "Hasaguli",
+            "Horeyala",
+            "Kabbahalli",
+            "Kannegala",
+            "Kodasoge",
+            "Madapattana",
+            "Terakanambi"
+          ]
+        },
+        {
+          "talukName": "Hanur",
+          "hoblis": [
+            "Hanur",
+            "Lokkanahalli",
+            "Martalli"
+          ],
+          "gramPanchayats": [
+            "Bailur",
+            "Bidinahalli",
+            "Chengadikere",
+            "Cowdalli",
+            "Hanur Rural",
+            "Huttur",
+            "Kamagere",
+            "Lokkanahalli",
+            "Martalli",
+            "P G Palya",
+            "Ramapura"
+          ]
+        },
+        {
+          "talukName": "Kollegala",
+          "hoblis": [
+            "Kasaba",
+            "Palya",
+            "Ramapura"
+          ],
+          "gramPanchayats": [
+            "Bandalalli",
+            "Chilakavadi",
+            "Doddinduvadi",
+            "Honda Rabalu",
+            "Kamagere",
+            "Kollegala Rural",
+            "Kuratti Hosur",
+            "Madhuvanahalli",
+            "Palya",
+            "Ramapura",
+            "Sathyagala"
+          ]
+        },
+        {
+          "talukName": "Yelandur",
+          "hoblis": [
+            "Agara",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Agara",
+            "B R Hills",
+            "Duggahatti",
+            "Gowdahalli",
+            "Honnooru",
+            "Kestur",
+            "Mamballi",
+            "Yelandur Rural",
+            "Yeragamballi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Chikkaballapur",
+      "taluks": [
+        {
+          "talukName": "Bagepalli",
+          "hoblis": [
+            "Chelur",
+            "Guluru",
+            "Kasaba",
+            "Mittemari",
+            "Pathapalya"
+          ],
+          "gramPanchayats": [
+            "Billuru",
+            "Chakavelu",
+            "Chelur",
+            "Devaragudipalli",
+            "Gorthapalli",
+            "Guluru",
+            "Julapalya",
+            "Kodikonda",
+            "Marganakunte",
+            "Mittemari",
+            "Pathapalya"
+          ]
+        },
+        {
+          "talukName": "Chikkaballapur",
+          "hoblis": [
+            "Kasaba",
+            "Mandikal",
+            "Nandi"
+          ],
+          "gramPanchayats": [
+            "Ajjavara",
+            "Aroor",
+            "Avalagurki",
+            "Gollachihalli",
+            "Kuppahalli",
+            "Manchabale",
+            "Mandikal",
+            "Nandi",
+            "Patrenahalli",
+            "Peresandra",
+            "Poshettihalli"
+          ]
+        },
+        {
+          "talukName": "Chintamani",
+          "hoblis": [
+            "Ambajidurga",
+            "Chilakalanerupu",
+            "Kaiwara",
+            "Kasaba",
+            "Mungnahalli",
+            "Muragamalla"
+          ],
+          "gramPanchayats": [
+            "Batakanahalli",
+            "Burudagunte",
+            "Chilakalanerupu",
+            "Ganjigunte",
+            "Iragampalli",
+            "Kaiwara",
+            "Kencharalahalli",
+            "Mindigal",
+            "Mungnahalli",
+            "Muragamalla",
+            "Yagavakote"
+          ]
+        },
+        {
+          "talukName": "Gauribidanur",
+          "hoblis": [
+            "D. Palya",
+            "Hosur",
+            "Kasaba",
+            "Manchenahalli",
+            "Nagaragere",
+            "Thondebavi"
+          ],
+          "gramPanchayats": [
+            "Alipur",
+            "Bommasandra",
+            "D. Palya",
+            "Darabur",
+            "Gedare",
+            "Hosur",
+            "Idagur",
+            "Manchenahalli",
+            "Minakanagurki",
+            "Nagaragere",
+            "Namagondalu",
+            "Thondebavi"
+          ]
+        },
+        {
+          "talukName": "Sidlaghatta",
+          "hoblis": [
+            "Bashettihalli",
+            "Jangamkote",
+            "Kasaba",
+            "Sadali"
+          ],
+          "gramPanchayats": [
+            "Abenahalli",
+            "Bashettihalli",
+            "Cheemangala",
+            "Dibburahalli",
+            "Ganjigunte",
+            "Jangamkote",
+            "Kundalagurki",
+            "Mallur",
+            "Sadali",
+            "Yelavahalli"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Chikkamagaluru",
+      "taluks": [
+        {
+          "talukName": "Chikkamagaluru",
+          "hoblis": [
+            "Aldur",
+            "Kalasapura",
+            "Kasaba",
+            "Vastare"
+          ],
+          "gramPanchayats": [
+            "Aldur",
+            "Ambale",
+            "Avathi",
+            "Belavadi",
+            "Byaravalli",
+            "Hirekolale",
+            "Hospet",
+            "Kalasapura",
+            "Kurubarahalli",
+            "Mugali",
+            "Shiravase",
+            "Vastare"
+          ]
+        },
+        {
+          "talukName": "Kadur",
+          "hoblis": [
+            "Birur",
+            "Kasaba",
+            "Sakharayapatna",
+            "Singatagere",
+            "Yagati"
+          ],
+          "gramPanchayats": [
+            "Asandi",
+            "Basur",
+            "Bilikallur",
+            "Chowlahiriyur",
+            "Emmedoddi",
+            "Giriyapura",
+            "Hirenallur",
+            "K. Bidare",
+            "Panchana Halli",
+            "Sakharayapatna",
+            "Singatagere",
+            "Yagati"
+          ]
+        },
+        {
+          "talukName": "Koppa",
+          "hoblis": [
+            "Hariharapura",
+            "Jayapura",
+            "Kammaradi",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Asagodu",
+            "Bhandigadi",
+            "Guddekoppa",
+            "Gunavanthi",
+            "Hariharapura",
+            "Herur",
+            "Jayapura",
+            "Kammaradi",
+            "Kigga",
+            "Megunda"
+          ]
+        },
+        {
+          "talukName": "Mudigere",
+          "hoblis": [
+            "Balur",
+            "Banakal",
+            "Gonibeedu",
+            "Kalasa",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "B. Hosahalli",
+            "Balur",
+            "Banakal",
+            "Daradahalli",
+            "Gonibeedu",
+            "Halmudigere",
+            "Hesgal",
+            "Idakini",
+            "Kalasa",
+            "Phalguni",
+            "Samse",
+            "Sunkasale"
+          ]
+        },
+        {
+          "talukName": "Tarikere",
+          "hoblis": [
+            "Ajjampura",
+            "Amrutapura",
+            "Kasaba",
+            "Lakkavalli",
+            "Lingadahalli",
+            "Shivani"
+          ],
+          "gramPanchayats": [
+            "Ajjampura",
+            "Amrutapura",
+            "Bavikere",
+            "Bukkambudhi",
+            "Doranahal",
+            "Hunasaghatta",
+            "Koranahalli",
+            "Lakkavalli",
+            "Lingadahalli",
+            "Shivani",
+            "Sokke"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Chitradurga",
+      "taluks": [
+        {
+          "talukName": "Challakere",
+          "hoblis": [
+            "Kasaba",
+            "Nayakanahatti",
+            "Parashurampura",
+            "Talaku"
+          ],
+          "gramPanchayats": [
+            "Belagere",
+            "Bommenahalli",
+            "Challakere Rural",
+            "Devareddyhalli",
+            "Doddaullarthi",
+            "Gowrasamudra",
+            "Mannekote",
+            "Nayakanahatti",
+            "Nerlagunte",
+            "Parashurampura",
+            "Puttarhalli",
+            "Sanikere",
+            "Talaku"
+          ]
+        },
+        {
+          "talukName": "Chitradurga",
+          "hoblis": [
+            "Bharamasagara",
+            "Hireguntanur",
+            "Kasaba",
+            "Turuvanur"
+          ],
+          "gramPanchayats": [
+            "Alagawadi",
+            "Balu",
+            "Bharamasagara",
+            "Bheemasamudra",
+            "Chitradurga Rural",
+            "D S Halli",
+            "Godabanahal",
+            "Halu",
+            "Hireguntanur",
+            "Isamudra",
+            "J N Kote",
+            "Kalamarahalli",
+            "Kurumaradikere",
+            "Madakaripura",
+            "Pandarahalli",
+            "Sirigere",
+            "Turuvanur"
+          ]
+        },
+        {
+          "talukName": "Hiriyur",
+          "hoblis": [
+            "Aimangala",
+            "Dharmapura",
+            "Javanagondanahalli",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Abbinahole",
+            "Aimangala",
+            "Dharmapura",
+            "Gouda Halli",
+            "Hartikote",
+            "Hiriyur Rural",
+            "Javanagondanahalli",
+            "Khandenahalli",
+            "Maskal",
+            "Metikurke",
+            "Ranganathapura",
+            "V.V. Pura",
+            "Yalladakere"
+          ]
+        },
+        {
+          "talukName": "Holalkere",
+          "hoblis": [
+            "B. Durga",
+            "Kasaba",
+            "Ramagiri"
+          ],
+          "gramPanchayats": [
+            "Arehalli",
+            "B. Durga",
+            "Chitrahalli",
+            "Gunderi",
+            "Holalkere Rural",
+            "Muthugadur",
+            "P.N. Halli",
+            "Ramagiri",
+            "Shirigiri",
+            "Talya",
+            "Tekalavatti"
+          ]
+        },
+        {
+          "talukName": "Hosadurga",
+          "hoblis": [
+            "Kasaba",
+            "Madadakere",
+            "Mathodu",
+            "Srirampura"
+          ],
+          "gramPanchayats": [
+            "Ballalasamudra",
+            "Belagur",
+            "Bokikere",
+            "Hosadurga Rural",
+            "Lakkihalli",
+            "Madadakere",
+            "Mathodu",
+            "Srirampura",
+            "Tarikere"
+          ]
+        },
+        {
+          "talukName": "Molakalmuru",
+          "hoblis": [
+            "Devasamudra",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "B G Kere",
+            "Byrapura",
+            "Devasamudra",
+            "Kondlahalli",
+            "Molakalmuru Rural",
+            "Rayapura",
+            "Rompura",
+            "Thammenahalli"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Dakshina Kannada",
+      "taluks": [
+        {
+          "talukName": "Bantwal",
+          "hoblis": [
+            "Bantwal",
+            "Panemangalore",
+            "Vittal"
+          ],
+          "gramPanchayats": [
+            "Alike",
+            "Amtoor",
+            "Ananthady",
+            "Balthila",
+            "Barimaru",
+            "Biliyoor",
+            "Bolanthoor",
+            "Chennaithodi",
+            "Golthamajalu",
+            "Idkidu",
+            "Ira",
+            "Kadeshivalaya",
+            "Kanyana",
+            "Karopady",
+            "Kavalapaduru",
+            "Kepu",
+            "Kolnadu",
+            "Kula",
+            "Mani",
+            "Maninalkuru",
+            "Navoor",
+            "Netlamudnoor",
+            "Panjikallu",
+            "Peruvai",
+            "Pudu",
+            "Punacha",
+            "Rayee",
+            "Sajipa Munnur",
+            "Sajipa Nadu",
+            "Sajipa Padu",
+            "Sangabettu",
+            "Sarapady",
+            "Vittal",
+            "Vittal Padnuru"
+          ]
+        },
+        {
+          "talukName": "Belthangady",
+          "hoblis": [
+            "Belthangady",
+            "Kokkada",
+            "Venur"
+          ],
+          "gramPanchayats": [
+            "Aladangady",
+            "Aralu",
+            "Badagakaranduru",
+            "Badyaru",
+            "Bandaru",
+            "Belal",
+            "Charmadi",
+            "Dharmasthala",
+            "Hathiyadka",
+            "Hosovu",
+            "Ilu",
+            "Kalamanja",
+            "Kaliyoor",
+            "Kaniyoor",
+            "Karaya",
+            "Kokkada",
+            "Laila",
+            "Machina",
+            "Malavanthige",
+            "Mundaje",
+            "Naravi",
+            "Neriya",
+            "Nidle",
+            "Padangadi",
+            "Puduvettu",
+            "Shibaje",
+            "Sonanduru",
+            "Sulkeri",
+            "Ujire",
+            "Urvalu",
+            "Venur"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Davanagere",
+      "taluks": [
+        {
+          "talukName": "Channagiri",
+          "hoblis": [
+            "Basavapatna",
+            "Kasaba",
+            "Santhebennur",
+            "Ubrani"
+          ],
+          "gramPanchayats": [
+            "Basavapatna",
+            "Channagiri Rural",
+            "Devarahalli",
+            "Hodigere",
+            "Kakanuru",
+            "Nallur",
+            "Pandomatti",
+            "Santhebennur",
+            "Sulekere",
+            "Ubrani"
+          ]
+        },
+        {
+          "talukName": "Davanagere",
+          "hoblis": [
+            "Anagodu",
+            "Anaji",
+            "Kasaba",
+            "Mayakonda"
+          ],
+          "gramPanchayats": [
+            "Alur",
+            "Anagodu",
+            "Anaji",
+            "Attigere",
+            "Bada",
+            "Bethur",
+            "Davanagere Rural",
+            "Elebethur",
+            "Hebbal",
+            "Hemmanabeta",
+            "Kandagal",
+            "Kukkavada",
+            "Kurki",
+            "Mayakonda",
+            "Nittur",
+            "Shirahatti",
+            "Syagale"
+          ]
+        },
+        {
+          "talukName": "Harihar",
+          "hoblis": [
+            "Kasaba",
+            "Malebennur"
+          ],
+          "gramPanchayats": [
+            "Bhanuvalli",
+            "Devarabelakere",
+            "Dittur",
+            "Halasanahalli",
+            "Hanagavadi",
+            "Harihar Rural",
+            "Malebennur",
+            "Nandigudi",
+            "Salakatte",
+            "Sarathi"
+          ]
+        },
+        {
+          "talukName": "Honnali",
+          "hoblis": [
+            "Govinakovi",
+            "Kasaba",
+            "Sasuvehalli"
+          ],
+          "gramPanchayats": [
+            "Arakere",
+            "Belaguthi",
+            "Benakanahalli",
+            "Govinakovi",
+            "Honnali Rural",
+            "Kaginelli",
+            "Kulikatte",
+            "Sasuvehalli",
+            "Savanahalli"
+          ]
+        },
+        {
+          "talukName": "Jagalur",
+          "hoblis": [
+            "Bilichodu",
+            "Kasaba",
+            "Sokke"
+          ],
+          "gramPanchayats": [
+            "Anaburu",
+            "Basavanakote",
+            "Bilichodu",
+            "Bistuvalli",
+            "Donehalli",
+            "Guttidurga",
+            "Jagalur Rural",
+            "Kallanagowdanahalli",
+            "Sokke"
+          ]
+        },
+        {
+          "talukName": "Nyamathi",
+          "hoblis": [
+            "Nyamathi"
+          ],
+          "gramPanchayats": [
+            "Belaguthi",
+            "Chiluru",
+            "Gowdanahalli",
+            "Kenchikoppa",
+            "Nyamathi Rural",
+            "Palakshapura"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Dharwad",
+      "taluks": [
+        {
+          "talukName": "Dharwad",
+          "hoblis": [
+            "Garag",
+            "Kasaba",
+            "Narendra"
+          ],
+          "gramPanchayats": [
+            "Amminabhavi",
+            "Bailpanjur",
+            "Chikkamalligawad",
+            "Dharwad Rural",
+            "Garag",
+            "Govankoppa",
+            "Hebbballi",
+            "Kallur",
+            "Kavalgeri",
+            "Kotur",
+            "Mandihal",
+            "Mansur",
+            "Mugad",
+            "Narendra",
+            "Pudakalkatti",
+            "Salakinkoppa",
+            "Ulligeri",
+            "Yadawad"
+          ]
+        },
+        {
+          "talukName": "Hubballi",
+          "hoblis": [
+            "Chhabbi",
+            "Gabbur",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Adargunchi",
+            "Anchatgeri",
+            "Bammapur",
+            "Bandiwad",
+            "Byahatti",
+            "Chhabbi",
+            "Gabbur",
+            "Gopankoppa",
+            "Hubballi Rural",
+            "Kusugal",
+            "Mantur",
+            "Noolvi",
+            "Shiraguppi",
+            "Sulla",
+            "Tarihal"
+          ]
+        },
+        {
+          "talukName": "Navalgund",
+          "hoblis": [
+            "Annigeri",
+            "Morab",
+            "Navalgund"
+          ],
+          "gramPanchayats": [
+            "Alagawadi",
+            "Annigeri",
+            "Arekurhatti",
+            "Ballur",
+            "Gudisagar",
+            "Hebbal",
+            "Ibrahimpur",
+            "Morab",
+            "Navalgund Rural",
+            "Saunshi",
+            "Shalvadi",
+            "Tirlapur",
+            "Yamanur"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Gadag",
+      "taluks": [
+        {
+          "talukName": "Gadag",
+          "hoblis": [
+            "Betageri",
+            "Hulkoti",
+            "Kasaba",
+            "Mulgund"
+          ],
+          "gramPanchayats": [
+            "Adavi Somapur",
+            "Antur Bentur",
+            "Asundi",
+            "Balaganur",
+            "Binkadakatti",
+            "Chikhandigol",
+            "Harlapur",
+            "Hulkoti",
+            "Kalasa",
+            "Lakkundi",
+            "Mulgund Rural",
+            "Soratur"
+          ]
+        },
+        {
+          "talukName": "Mundargi",
+          "hoblis": [
+            "Dambal",
+            "Hesaroor",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Alur",
+            "Bennihalli",
+            "Dambal",
+            "Doni",
+            "Hammigi",
+            "Hesaroor",
+            "Jalihal",
+            "Kalkeri",
+            "Kelur",
+            "Meundi",
+            "Pethalur"
+          ]
+        },
+        {
+          "talukName": "Ron",
+          "hoblis": [
+            "Gajendragad",
+            "Holealur",
+            "Kasaba",
+            "Naregal"
+          ],
+          "gramPanchayats": [
+            "Abbigere",
+            "Belavanaki",
+            "Gogeri",
+            "Halkeri",
+            "Holealur",
+            "Jakkali",
+            "Kotumachagi",
+            "Mallapur",
+            "Menasagi",
+            "Mushigeri",
+            "Nidagundi",
+            "Sudi"
+          ]
+        },
+        {
+          "talukName": "Shirahatti",
+          "hoblis": [
+            "Bellatti",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Balehosur",
+            "Bellatti",
+            "Chebbi",
+            "Devihal",
+            "Hebbal",
+            "Magadi",
+            "Shigli",
+            "Sugnalli",
+            "Vadavi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Hassan",
+      "taluks": [
+        {
+          "talukName": "Alur",
+          "hoblis": [
+            "K. Hosakote",
+            "Kasaba",
+            "Palya",
+            "Rayarakoppal"
+          ],
+          "gramPanchayats": [
+            "Alur Rural",
+            "Bypass",
+            "Hanchur",
+            "K. Hosakote",
+            "Karagodu",
+            "Kenchammana Hoskote",
+            "Madabalu",
+            "Magge",
+            "Palya",
+            "Rayarakoppal"
+          ]
+        },
+        {
+          "talukName": "Arsikere",
+          "hoblis": [
+            "Banavara",
+            "Gandasi",
+            "Javagal",
+            "Kanakatte",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Aggunda",
+            "Arsikere Rural",
+            "Banavara",
+            "Bilikere",
+            "D.M. Kurke",
+            "Gandasi",
+            "Haranahalli",
+            "Javagal",
+            "Kalyadi",
+            "Kanakatte",
+            "Kuruvanka",
+            "Madalu",
+            "Yeliyur"
+          ]
+        },
+        {
+          "talukName": "Belur",
+          "hoblis": [
+            "Arehalli",
+            "Bikkodu",
+            "Halebeedu",
+            "Kasaba",
+            "Madihalli"
+          ],
+          "gramPanchayats": [
+            "Adagur",
+            "Anugatta",
+            "Arehalli",
+            "Belur Rural",
+            "Bikkodu",
+            "Halebeedu",
+            "Kushavara",
+            "Madihalli",
+            "Nagenahalli",
+            "Pushpagiri"
+          ]
+        },
+        {
+          "talukName": "Channarayapatna",
+          "hoblis": [
+            "Bagur",
+            "Dandiganahalli",
+            "Hirisave",
+            "Kasaba",
+            "Nuggehalli",
+            "Shravanabelagola"
+          ],
+          "gramPanchayats": [
+            "Anekere",
+            "Bagur",
+            "Baladare",
+            "Bindenahalli",
+            "Channarayapatna Rural",
+            "Dandiganahalli",
+            "Didaga",
+            "Hirisave",
+            "Jambur",
+            "Kantharajapura",
+            "Nuggehalli",
+            "Shravanabelagola",
+            "Udayapura"
+          ]
+        },
+        {
+          "talukName": "Hassan",
+          "hoblis": [
+            "Dudda",
+            "Kasaba",
+            "Kattaya",
+            "Salagame",
+            "Shantigrama"
+          ],
+          "gramPanchayats": [
+            "Alur",
+            "Anuvinakatte",
+            "B.Katikere",
+            "Bageshapura",
+            "Dudda",
+            "Gorur",
+            "Halekote",
+            "Hassan Rural",
+            "Kattaya",
+            "Koravangala",
+            "Mosale Hosahalli",
+            "Salagame",
+            "Shantigrama",
+            "Tejur",
+            "Yalagod"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Haveri",
+      "taluks": [
+        {
+          "talukName": "Hangal",
+          "hoblis": [
+            "Akki Alur",
+            "Bommanahalli",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Akki Alur",
+            "Alur",
+            "Baichavalli",
+            "Balambidu",
+            "Bommanahalli",
+            "Gejjihalli",
+            "Gondi",
+            "Kusanur",
+            "Maharajapet",
+            "Tilavalli",
+            "Yalvatti"
+          ]
+        },
+        {
+          "talukName": "Haveri",
+          "hoblis": [
+            "Guttal",
+            "Karajagi",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Agadi",
+            "Aladakatti",
+            "Devagiri",
+            "Guttal",
+            "Hathimattur",
+            "Hosaritti",
+            "Karajagi",
+            "Katenahalli",
+            "Kurubagonda",
+            "Negalur",
+            "Yalavigi"
+          ]
+        },
+        {
+          "talukName": "Hirekerur",
+          "hoblis": [
+            "Hamsabhavi",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Aladakatti",
+            "Chikkerur",
+            "Dudihalli",
+            "Hamsabhavi",
+            "Kachavi",
+            "Kod",
+            "Madaloor",
+            "Mudenur",
+            "Sutakoti",
+            "Tumbinakeri"
+          ]
+        },
+        {
+          "talukName": "Ranebennur",
+          "hoblis": [
+            "Halageri",
+            "Kasaba",
+            "Kuppelur",
+            "Medleri"
+          ],
+          "gramPanchayats": [
+            "Antaravalli",
+            "Aremallapur",
+            "Asundi",
+            "Chaudanapura",
+            "Halageri",
+            "Hirebidari",
+            "Kakol",
+            "Khandenahalli",
+            "Kuppelur",
+            "Medleri",
+            "Sunakalbidari"
+          ]
+        },
+        {
+          "talukName": "Shiggaon",
+          "hoblis": [
+            "Bankapur",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Andalgi",
+            "Bankapur Rural",
+            "Chandapur",
+            "Dhundshi",
+            "Hulgur",
+            "Khadarampur",
+            "Kyasanur",
+            "Tadas",
+            "Yalavigi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Kalaburagi",
+      "taluks": [
+        {
+          "talukName": "Afzalpur",
+          "hoblis": [
+            "Afzalpur",
+            "Atnur",
+            "Mashal"
+          ],
+          "gramPanchayats": [
+            "Afzalpur Rural",
+            "Atnur",
+            "Badadal",
+            "Banderwad",
+            "Chowdapur",
+            "Dhangapur",
+            "Gubbewad",
+            "Havinahalli",
+            "Karajgi",
+            "Madra",
+            "Mannur",
+            "Mashal",
+            "Revoor",
+            "Udchan"
+          ]
+        },
+        {
+          "talukName": "Aland",
+          "hoblis": [
+            "Aland",
+            "Narona",
+            "Nimberga"
+          ],
+          "gramPanchayats": [
+            "Aland Rural",
+            "Ambalga",
+            "Bhusnoor",
+            "Bodhan",
+            "Chinchansoor",
+            "Dhangapur",
+            "Gola",
+            "Hittalsirur",
+            "Khadalpur",
+            "Korhalli",
+            "Madiyal",
+            "Narona",
+            "Nimberga",
+            "Savalgi",
+            "Zalki"
+          ]
+        },
+        {
+          "talukName": "Chittapur",
+          "hoblis": [
+            "Chittapur",
+            "Nalwar",
+            "Shahabad"
+          ],
+          "gramPanchayats": [
+            "Allur",
+            "Bhagewadi",
+            "Chittapur Rural",
+            "Dandoti",
+            "Diggaon",
+            "Gundgurthi",
+            "Kollur",
+            "Malgatti",
+            "Mugulnaga",
+            "Nalwar",
+            "Ravoor",
+            "Shahabad Rural",
+            "Tengli",
+            "Wadi Rural"
+          ]
+        },
+        {
+          "talukName": "Jewargi",
+          "hoblis": [
+            "Andola",
+            "Jewargi",
+            "Nelogi"
+          ],
+          "gramPanchayats": [
+            "Andola",
+            "Aralgundgi",
+            "Belur",
+            "Gogipeth",
+            "Ijeri",
+            "Inamdar",
+            "Jainapur",
+            "Jevargi Rural",
+            "Kudalhangargi",
+            "Madri",
+            "Mandewal",
+            "Nelogi",
+            "Yedrami",
+            "Yelwar"
+          ]
+        },
+        {
+          "talukName": "Kalaburagi",
+          "hoblis": [
+            "Farhatabad",
+            "Firozabad",
+            "Kasaba",
+            "Mahagaon"
+          ],
+          "gramPanchayats": [
+            "Aurad (B)",
+            "Bolewad",
+            "Dongargaon",
+            "Farhatabad",
+            "Firozabad",
+            "Hagargi",
+            "Harsoor",
+            "Hassanapur",
+            "Hattigudur",
+            "Hiranur",
+            "Holkunda",
+            "Kalaburagi Rural",
+            "Kamalapur",
+            "Khaja Kotnoor",
+            "Khandal",
+            "Mahagaon",
+            "Melkunda",
+            "Minajagi",
+            "Nandur",
+            "Panegaon",
+            "Patwada",
+            "Savalgi",
+            "Sonth",
+            "Srinivas Saradgi",
+            "Syed Chincholi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Kodagu",
+      "taluks": [
+        {
+          "talukName": "Madikeri",
+          "hoblis": [
+            "Bhagamandala",
+            "Madikeri",
+            "Napoklu",
+            "Sampaje"
+          ],
+          "gramPanchayats": [
+            "Bengoor",
+            "Bhagamandala",
+            "Cherambane",
+            "Galibeedu",
+            "Hakathur",
+            "Hodawada",
+            "K Nidugane",
+            "Kakkabe",
+            "Kalakeri Nidugane",
+            "Karike",
+            "Karnangeri",
+            "Katakeri",
+            "Kottamudi",
+            "Made",
+            "Maragodu",
+            "Mekeri",
+            "Mukkodlu",
+            "Napoklu",
+            "Nariyandada",
+            "Peraaje",
+            "Sampaje",
+            "Thalathmane"
+          ]
+        },
+        {
+          "talukName": "Somwarpet",
+          "hoblis": [
+            "Kodlipet",
+            "Kushalnagar",
+            "Shanivarsante",
+            "Shanthally",
+            "Somwarpet",
+            "Suntikoppa"
+          ],
+          "gramPanchayats": [
+            "Abburu",
+            "Aluru Siddapura",
+            "Ankanahalli",
+            "Basavanahalli",
+            "Bessur",
+            "Chettalli",
+            "Chowdlu",
+            "Garagandur",
+            "Gowdalli",
+            "Gundagutti",
+            "Handli",
+            "Hanja",
+            "Hardoor",
+            "Herur",
+            "Igoor",
+            "Kambibane",
+            "Kodlipet",
+            "Kudige",
+            "Kushalnagar",
+            "Nidtha",
+            "Sanivarasanthe",
+            "Shanthalli",
+            "Somwarpet Rural",
+            "Suntikoppa",
+            "Tholur Shettalli",
+            "Valnur Thyagathur"
+          ]
+        },
+        {
+          "talukName": "Virajpet",
+          "hoblis": [
+            "Ammathi",
+            "Balele",
+            "Ponnampet",
+            "Srimangala",
+            "Virajpet"
+          ],
+          "gramPanchayats": [
+            "Arameri",
+            "Aruvathoklu",
+            "Balele",
+            "Balyamandur",
+            "Bettageri",
+            "Birunani",
+            "Chembebellur",
+            "Chennayanakote",
+            "Devanur",
+            "Halligattu",
+            "Hathur",
+            "Heggala",
+            "Hudikeri",
+            "K. Badaga",
+            "Kadanga",
+            "Kedamullur",
+            "Kunda",
+            "Mayamudi",
+            "Murnad",
+            "Nalkeri",
+            "Nittoor",
+            "Ponnampet",
+            "Srimangala",
+            "T. Shettigeri",
+            "Thithimathi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Kolar",
+      "taluks": [
+        {
+          "talukName": "Bangarapet",
+          "hoblis": [
+            "Boodikote",
+            "Kamasamudra",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Alambagiri",
+            "Battamangala",
+            "Boodikote",
+            "Dodda Ankanahalli",
+            "Golligadahalli",
+            "Hulikunte",
+            "Kamasamudra",
+            "Karamangala",
+            "Kyalaganahalli",
+            "Maganur"
+          ]
+        },
+        {
+          "talukName": "Kolar",
+          "hoblis": [
+            "Holur",
+            "Huthur",
+            "Kasaba",
+            "Sugutur",
+            "Vemagal",
+            "Vokkaleri"
+          ],
+          "gramPanchayats": [
+            "Arahaballi",
+            "Begli Hosahalli",
+            "Chowdadenahalli",
+            "Doddahasala",
+            "Holur",
+            "Huthur",
+            "Kembodi",
+            "Kogilahalli",
+            "Kyalanur",
+            "Muduvadi",
+            "Sugutur",
+            "Vemagal",
+            "Vokkaleri"
+          ]
+        },
+        {
+          "talukName": "Malur",
+          "hoblis": [
+            "Kasaba",
+            "Lakkur",
+            "Masthi",
+            "Tekal"
+          ],
+          "gramPanchayats": [
+            "Chikka Tirupathi",
+            "Dodda Shivara",
+            "Kudiyanur",
+            "Lakkur",
+            "Masti",
+            "Nosanur",
+            "Santhehalli",
+            "Tekal",
+            "Thoralahalli"
+          ]
+        },
+        {
+          "talukName": "Mulbagal",
+          "hoblis": [
+            "Avani",
+            "Byrakur",
+            "Duggasandra",
+            "Kasaba",
+            "Thayalur"
+          ],
+          "gramPanchayats": [
+            "Agara",
+            "Avani",
+            "Byrakur",
+            "Devarayasamudra",
+            "Duggasandra",
+            "Kappalamadagu",
+            "Kurudumale",
+            "Nangali",
+            "Sonnavadi",
+            "Thayalur",
+            "Yeldur"
+          ]
+        },
+        {
+          "talukName": "Srinivaspur",
+          "hoblis": [
+            "Kasaba",
+            "Nelavanki",
+            "Rayalpad",
+            "Ronur",
+            "Yeldur"
+          ],
+          "gramPanchayats": [
+            "Aripalli",
+            "Bairegowdanahalli",
+            "Chaldiganahalli",
+            "Dalasanur",
+            "Gownipalli",
+            "Hodali",
+            "Nelavanki",
+            "Rayalpad",
+            "Ronur",
+            "Yeldur"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Koppal",
+      "taluks": [
+        {
+          "talukName": "Gangavathi",
+          "hoblis": [
+            "Hemagudda",
+            "Karatagi",
+            "Kasaba",
+            "Navali"
+          ],
+          "gramPanchayats": [
+            "Anegundi",
+            "Ayodhya",
+            "Basapatna",
+            "Challur",
+            "Danapura",
+            "Gangavathi Rural",
+            "Hanavala",
+            "Hemagudda",
+            "Hulihyder",
+            "Karatagi",
+            "Mallapur",
+            "Navali",
+            "Pragathinagar",
+            "Sanapur",
+            "Sriramanagar"
+          ]
+        },
+        {
+          "talukName": "Koppal",
+          "hoblis": [
+            "Alavandi",
+            "Hiresindogi",
+            "Irkalgada",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Alavandi",
+            "Bahaddurbandi",
+            "Bettageri",
+            "Bisarahalli",
+            "Chilawadagi",
+            "Ginigera",
+            "Hiresindogi",
+            "Hitnal",
+            "Irkalgada",
+            "Kidadhal",
+            "Koppal Rural",
+            "Kowloor",
+            "Maddher",
+            "Munirabad"
+          ]
+        },
+        {
+          "talukName": "Kushtagi",
+          "hoblis": [
+            "Hanumasagara",
+            "Kasaba",
+            "Tavaragera",
+            "Turvihala"
+          ],
+          "gramPanchayats": [
+            "Balanji",
+            "Biyanahal",
+            "Chalgera",
+            "Dotihal",
+            "Hanumasagara",
+            "Hiremannapur",
+            "Hoolageri",
+            "Kushtagi Rural",
+            "Tavaragera",
+            "Turvihala",
+            "Yelburthi"
+          ]
+        },
+        {
+          "talukName": "Yelburga",
+          "hoblis": [
+            "Bevoor",
+            "Hirewankalakunta",
+            "Kasaba",
+            "Kukanoor",
+            "Mangalooru"
+          ],
+          "gramPanchayats": [
+            "Banda",
+            "Bevoor",
+            "Bhanapur",
+            "Binnal",
+            "Hirewankalakunta",
+            "Itagi",
+            "Kukanoor",
+            "Mangalooru",
+            "Mudhol",
+            "Yelburga Rural"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Mandya",
+      "taluks": [
+        {
+          "talukName": "K.R. Pet",
+          "hoblis": [
+            "Akkihebbal",
+            "Bookanakere",
+            "Kasaba",
+            "Kikkeri",
+            "Santhebachahalli",
+            "Seelanere"
+          ],
+          "gramPanchayats": [
+            "Aghalaya",
+            "Akkihebbal",
+            "Alenahalli",
+            "Ballekere",
+            "Bandahole",
+            "Bookanakere",
+            "Hariharapura",
+            "Hosa Holalu",
+            "K.R. Pet Rural",
+            "Kikkeri",
+            "Makavalli",
+            "Murukanahalli",
+            "Santhebachahalli",
+            "Seelanere",
+            "Sindhaghatta",
+            "Thendekere"
+          ]
+        },
+        {
+          "talukName": "Maddur",
+          "hoblis": [
+            "Athagur",
+            "Chikkarasinakere",
+            "Kasaba",
+            "Koppa"
+          ],
+          "gramPanchayats": [
+            "Abalavadi",
+            "Aluru",
+            "Arekal Doddi",
+            "Athaguru",
+            "Besagarahalli",
+            "Chikkarasinakere",
+            "Deshalli",
+            "Doddarasinakere",
+            "Gejjalagere",
+            "Hemmanahalli",
+            "Huligerepura",
+            "Kestur",
+            "Koppa",
+            "Maddur Rural",
+            "Navile",
+            "Nidaghatta",
+            "S.I. Honnalagere",
+            "Sommanahalli",
+            "Thoppanahalli",
+            "Valagerehalli"
+          ]
+        },
+        {
+          "talukName": "Malavalli",
+          "hoblis": [
+            "B.G. Pura",
+            "Halaguru",
+            "Kasaba",
+            "Kirugavalu"
+          ],
+          "gramPanchayats": [
+            "Agasanapura",
+            "B.G. Pura",
+            "Bandaliguda",
+            "Belakavadi",
+            "Boppagowdanapura",
+            "Chottanahalli",
+            "Dalavayi Kodihalli",
+            "Dasanadoddi",
+            "Halaguru",
+            "Hittanahalli",
+            "Husukuru",
+            "Kalkuni",
+            "Kirugavalu",
+            "Kundur",
+            "Muttanahalli",
+            "Nittur",
+            "Pandithahalli",
+            "Ravandur",
+            "T.O. Halli"
+          ]
+        },
+        {
+          "talukName": "Mandya",
+          "hoblis": [
+            "Basaralu",
+            "Dudda",
+            "Kasaba",
+            "Keragodu",
+            "Kothathi"
+          ],
+          "gramPanchayats": [
+            "B.Gowdagere",
+            "Basaralu",
+            "Bevinahalli",
+            "Bheemanakere",
+            "Chandagalu",
+            "Dudda",
+            "Echagere",
+            "G. Malligere",
+            "Gopalapura",
+            "H. Malligere",
+            "Hallegere",
+            "Hanakeri",
+            "Holalu",
+            "Honnayakanahalli",
+            "Hulivana",
+            "K. Malligere",
+            "Kadur",
+            "Keragodu",
+            "Kothathi",
+            "Mangala",
+            "Mutthegere",
+            "Sathanur",
+            "Shivalli",
+            "Sundahalli",
+            "Thangalagere",
+            "Yeliyur"
+          ]
+        },
+        {
+          "talukName": "Nagamangala",
+          "hoblis": [
+            "Bellur",
+            "Bindiganavile",
+            "Devalapura",
+            "Honakere",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "A.Nagathihalli",
+            "Anugondanahalli",
+            "Bellur",
+            "Bindiganavile",
+            "Bogadi",
+            "Bramhadevarahalli",
+            "Devalapura",
+            "Doddajataka",
+            "Honakere",
+            "Kadaballi",
+            "Kambadahalli",
+            "Kotebetta",
+            "Nagamangala Rural",
+            "Nelligere",
+            "Palagrahara"
+          ]
+        },
+        {
+          "talukName": "Pandavapura",
+          "hoblis": [
+            "Chinkurli",
+            "Kasaba",
+            "Melukote"
+          ],
+          "gramPanchayats": [
+            "Aralakuppe",
+            "Bannangadi",
+            "Bebigiri",
+            "Chinkurli",
+            "Damadahalli",
+            "Haralahalli",
+            "Honakere",
+            "K. Bettehalli",
+            "Kennalu",
+            "Kyathanahalli",
+            "Melukote",
+            "Nirakere",
+            "P.T. Kaval",
+            "Sunagahalli",
+            "Visvesvarapura"
+          ]
+        },
+        {
+          "talukName": "Srirangapatna",
+          "hoblis": [
+            "Arakere",
+            "Belagola",
+            "K. Shettihalli",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Arakere",
+            "Belagola",
+            "Bommuru Agrahara",
+            "Darashaguppe",
+            "Gendehosahalli",
+            "K. Shettihalli",
+            "K.R. Sagar",
+            "Kodik കൊಪ್ಪ",
+            "Mahadevapura",
+            "Melapura",
+            "Naganahalli",
+            "Palahalli",
+            "Srirangapatna Rural",
+            "T.M. Hosur"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Mysuru",
+      "taluks": [
+        {
+          "talukName": "Heggadadevanakote",
+          "hoblis": [
+            "Antarasanthe",
+            "Hampapura",
+            "Kasaba",
+            "Saragur"
+          ],
+          "gramPanchayats": [
+            "Annur",
+            "Antarasanthe",
+            "B. Matakere",
+            "Balle",
+            "Chakkalur",
+            "Chamalanapura",
+            "D.B. Kuppe",
+            "Hampapura",
+            "Handpost",
+            "Hirihati",
+            "Hommaragalli",
+            "Hondarabalu",
+            "Hura",
+            "K. Belathur",
+            "Kyathanahalli",
+            "Magudilu",
+            "Mallahalli",
+            "Metikuppe",
+            "N. Begur",
+            "Saragur"
+          ]
+        },
+        {
+          "talukName": "Hunsur",
+          "hoblis": [
+            "Bilikere",
+            "Gavadagere",
+            "Hanagodu",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Bannikuppe",
+            "Bilikere",
+            "Bilikere (K)",
+            "Chilkur",
+            "Dharmapura",
+            "Gavadagere",
+            "Gowdagere",
+            "Hanagodu",
+            "Hebbalu",
+            "Heggandur",
+            "Hunsur Rural",
+            "Kallahalli",
+            "Kattemalalavadi",
+            "Kirijaji",
+            "Modur",
+            "Mudalakoppalu",
+            "Nilavadi",
+            "Rathinapuri",
+            "Sannenahalli",
+            "Udbur"
+          ]
+        },
+        {
+          "talukName": "Mysuru",
+          "hoblis": [
+            "Ilavala",
+            "Jayapura",
+            "Kasaba",
+            "Varuna"
+          ],
+          "gramPanchayats": [
+            "Anandur",
+            "Ayarahalli",
+            "Bommenahalli",
+            "Bugathagalli",
+            "Chamundi Hill",
+            "Dadigahalli",
+            "Daripura",
+            "Dhanagalli",
+            "Doora",
+            "Elivala",
+            "Gopalapura",
+            "Gungralchatra",
+            "Harohalli",
+            "Huyilalu",
+            "Kadakola",
+            "Kergalli",
+            "Kotehundi",
+            "Madanahalli",
+            "Mandakalli",
+            "Marballi",
+            "Mellahalli",
+            "Nadanahalli",
+            "Ramanahalli",
+            "Rammanahalli",
+            "Siddalingapura",
+            "Sinduvalli",
+            "Udbur",
+            "Vajamangala",
+            "Varuna"
+          ]
+        },
+        {
+          "talukName": "Nanjangud",
+          "hoblis": [
+            "Biligere",
+            "Chatra",
+            "Dodda Kavalande",
+            "Hullahalli",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Ariyur",
+            "Badanavalu",
+            "Biligere",
+            "Chamalapura",
+            "Chikkayennegunda",
+            "Devanur",
+            "Deveerammanahalli",
+            "Dodda Kavalande",
+            "Hardanahalli",
+            "Heggadahalli",
+            "Hemmaragala",
+            "Hoskote",
+            "Hullahalli",
+            "Hur",
+            "Kalale",
+            "Karya",
+            "Kempisiddanahundi",
+            "Kurahatti",
+            "Malkundi",
+            "Navilur",
+            "Sura",
+            "Tagadur",
+            "Tayur",
+            "Thandavapura",
+            "Tumbanur"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Raichur",
+      "taluks": [
+        {
+          "talukName": "Devadurga",
+          "hoblis": [
+            "Arakera",
+            "Gabbur",
+            "Jalahalli",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Arakera",
+            "B. Gudi",
+            "Bunkaldoddi",
+            "Devadurga Rural",
+            "Gabbur",
+            "Galag",
+            "Jalahalli",
+            "Kappar",
+            "Kothadoddi",
+            "Mundargi",
+            "Ramadurga"
+          ]
+        },
+        {
+          "talukName": "Lingsugur",
+          "hoblis": [
+            "Guragunta",
+            "Hatti",
+            "Kasaba",
+            "Mudagal"
+          ],
+          "gramPanchayats": [
+            "Amingad",
+            "Anahosur",
+            "Chavadi",
+            "Gejjalagatta",
+            "Guragunta",
+            "Hatti",
+            "Hatti Rural",
+            "Kannanayakanahalli",
+            "Lingsugur Rural",
+            "Maski",
+            "Mudagal Rural",
+            "Santhekallur",
+            "Vandali"
+          ]
+        },
+        {
+          "talukName": "Manvi",
+          "hoblis": [
+            "Kallur",
+            "Kasaba",
+            "Kavital",
+            "Pannur",
+            "Sirwar"
+          ],
+          "gramPanchayats": [
+            "Bagalawad",
+            "Byagawat",
+            "Cheekalparvi",
+            "Heera",
+            "Hirekotnekal",
+            "Kallur",
+            "Kavital",
+            "Kurdi",
+            "Manvi Rural",
+            "Neermanvi",
+            "Pannur",
+            "Pothnal",
+            "Sirwar"
+          ]
+        },
+        {
+          "talukName": "Raichur",
+          "hoblis": [
+            "Chandrabanda",
+            "Kalmala",
+            "Kasaba",
+            "Yeragera"
+          ],
+          "gramPanchayats": [
+            "Askihal",
+            "Bichali",
+            "Chandrabanda",
+            "Chikkasugur",
+            "Devarasugur",
+            "Gillesugur",
+            "Idapanur",
+            "Kalmala",
+            "Marchathal",
+            "Matmari",
+            "Raichur Rural",
+            "Yeragera"
+          ]
+        },
+        {
+          "talukName": "Sindhanur",
+          "hoblis": [
+            "Balaganur",
+            "Gorebal",
+            "Jawalgera",
+            "Kasaba",
+            "Turvihal"
+          ],
+          "gramPanchayats": [
+            "Badarli",
+            "Balaganur",
+            "Gorebal",
+            "Hedaginal",
+            "Jawalgera",
+            "Kannamadu",
+            "Roudkunda",
+            "Salagunda",
+            "Sindhanur Rural",
+            "Somlapur",
+            "Turvihal"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Ramanagara",
+      "taluks": [
+        {
+          "talukName": "Channapatna",
+          "hoblis": [
+            "Dashavara",
+            "Honganur",
+            "Kasaba",
+            "Malur",
+            "Virupakshapura"
+          ],
+          "gramPanchayats": [
+            "Akkuru",
+            "B V Halli",
+            "Bevoor",
+            "Brahmani",
+            "Byadarahalli",
+            "Chakkalur",
+            "Dashavara",
+            "Honganur",
+            "Honnanayakanahalli",
+            "Iggaluru",
+            "Kudlur",
+            "M B Halli",
+            "Makali",
+            "Malur",
+            "Mathikere",
+            "Sogala",
+            "V Pura"
+          ]
+        },
+        {
+          "talukName": "Kanakapura",
+          "hoblis": [
+            "Harohalli",
+            "Kasaba",
+            "Maralavadi",
+            "Sathnur",
+            "Uyyamballi"
+          ],
+          "gramPanchayats": [
+            "Alahalli",
+            "Aralalu",
+            "Bannimukodlu",
+            "Chikhamudavadi",
+            "Dodda-Alahalli",
+            "Ganalu",
+            "Halaguru",
+            "Harohalli",
+            "Hegganur",
+            "Hosadurga",
+            "Hulibele",
+            "Kablur",
+            "Kachuvanahalli",
+            "Kallahalli",
+            "Kallalli",
+            "Keregalu",
+            "Kodihalli",
+            "Kolanur",
+            "Malagalu",
+            "Maralavadi",
+            "Mullalli",
+            "Narayanapura",
+            "Sathanur",
+            "Sigehalli",
+            "Somanahalli",
+            "T. Gollahalli",
+            "T.K. Halli",
+            "Therubeedi",
+            "Tungani",
+            "Uyyamballi"
+          ]
+        },
+        {
+          "talukName": "Magadi",
+          "hoblis": [
+            "Kasaba",
+            "Kudur",
+            "Madabal",
+            "Solur",
+            "Thippasandra"
+          ],
+          "gramPanchayats": [
+            "Agalakote",
+            "Biskur",
+            "Chikkahalli",
+            "Chikkayellappa",
+            "Gudemaranahalli",
+            "Hulikal",
+            "Kalyana",
+            "Kudur",
+            "Madabal",
+            "Mathikere",
+            "Nagasandra",
+            "Neralavadi",
+            "Solur",
+            "Srigiripura",
+            "Thippasandra",
+            "Viswanathapura"
+          ]
+        },
+        {
+          "talukName": "Ramanagara",
+          "hoblis": [
+            "Bidadi",
+            "Kailancha",
+            "Kasaba",
+            "Kutgal"
+          ],
+          "gramPanchayats": [
+            "Bannikuppe",
+            "Bidadi",
+            "Byramangala",
+            "Hanchikuppe",
+            "Harisandra",
+            "Hujagal",
+            "Kailancha",
+            "Kootagal",
+            "Kyasapura",
+            "Mayaganahalli",
+            "Shanubhoganahalli",
+            "Sugganahalli",
+            "Vibhutikere"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Shivamogga",
+      "taluks": [
+        {
+          "talukName": "Bhadravati",
+          "hoblis": [
+            "Holehonnur",
+            "Kasaba",
+            "Kudligere"
+          ],
+          "gramPanchayats": [
+            "Agaradahalli",
+            "Anveri",
+            "Arabilachi",
+            "Barandur",
+            "Bhadravati Rural",
+            "Donabaghatta",
+            "Gondi",
+            "Hiriyur",
+            "Holehonnur",
+            "Kudligere",
+            "Mangote",
+            "Siddapura",
+            "Yedehalli"
+          ]
+        },
+        {
+          "talukName": "Sagara",
+          "hoblis": [
+            "Anandapura",
+            "Avinahalli",
+            "Kasaba",
+            "Talaguppa"
+          ],
+          "gramPanchayats": [
+            "Anandapura",
+            "Arasalu",
+            "Avinahalli",
+            "Bhonandur",
+            "Gowthampura",
+            "Hirenallur",
+            "Jog Falls",
+            "Kargal",
+            "Keladi",
+            "Linganamakki",
+            "Sagara Rural",
+            "Talaguppa",
+            "Thumari",
+            "Uluru"
+          ]
+        },
+        {
+          "talukName": "Shikaripura",
+          "hoblis": [
+            "Anjanapura",
+            "Kasaba",
+            "Udugani"
+          ],
+          "gramPanchayats": [
+            "Ambaragoppa",
+            "Anjanapura",
+            "Bannuru",
+            "Choradi",
+            "Hitturu",
+            "Issuru",
+            "Kavaspur",
+            "Nyamathi",
+            "Shikaripura Rural",
+            "Shiralkoppa",
+            "Udugani"
+          ]
+        },
+        {
+          "talukName": "Shivamogga",
+          "hoblis": [
+            "Harnahalli",
+            "Holaluru",
+            "Kasaba",
+            "Nidige"
+          ],
+          "gramPanchayats": [
+            "Abbalagere",
+            "Ayanur",
+            "Bikkonahalli",
+            "Gajanur",
+            "Harnahalli",
+            "Holaluru",
+            "Holehonnur",
+            "Koodli",
+            "Kumsi",
+            "Nidige",
+            "Purale",
+            "Shivamogga Rural",
+            "Sominakoppa",
+            "Sowlanga",
+            "Urudugere"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Tumakuru",
+      "taluks": [
+        {
+          "talukName": "Chikkanayakanahalli",
+          "hoblis": [
+            "Handanakere",
+            "Huliyaru",
+            "Kandikere",
+            "Kasaba",
+            "Settikere"
+          ],
+          "gramPanchayats": [
+            "Baraguru",
+            "Belaguli",
+            "Chikkanayakanahalli Rural",
+            "Dabbegatta",
+            "Handanakere",
+            "Hosalalli",
+            "Huliyaru",
+            "Kandikere",
+            "Kenchapura",
+            "Mathighatta",
+            "Settikere",
+            "Thimmanahalli",
+            "Yelanadu"
+          ]
+        },
+        {
+          "talukName": "Gubbi",
+          "hoblis": [
+            "Chandrashekarapura",
+            "Chelur",
+            "Hagalavadi",
+            "Kadaba",
+            "Kasaba",
+            "Nittur"
+          ],
+          "gramPanchayats": [
+            "Adagur",
+            "Alilaghatta",
+            "Bidanagere",
+            "C.S. Pura",
+            "Chandrashekarapura",
+            "Chelur",
+            "Gubbi Rural",
+            "Hagalavadi",
+            "Herur",
+            "Hosakere",
+            "Kadaba",
+            "Kallur",
+            "M.H. Patna",
+            "Nittur",
+            "Sivigere",
+            "Yelagalavadi"
+          ]
+        },
+        {
+          "talukName": "Koratagere",
+          "hoblis": [
+            "Chennarayanadurga",
+            "Holavanahalli",
+            "Kasaba",
+            "Kolala"
+          ],
+          "gramPanchayats": [
+            "Akkirampura",
+            "Bommenahalli",
+            "Chennarayanadurga",
+            "Holavanahalli",
+            "Irakanahalli",
+            "Kolala",
+            "Koratagere Rural",
+            "Thumbadi",
+            "Vaddagere",
+            "Yele Rampura"
+          ]
+        },
+        {
+          "talukName": "Kunigal",
+          "hoblis": [
+            "Amruthur",
+            "Huliyurdurga",
+            "Kasaba",
+            "Kothigere",
+            "Yediyur"
+          ],
+          "gramPanchayats": [
+            "Amruthur",
+            "Bidanagere",
+            "Bilidevalaya",
+            "Chowdanakuppe",
+            "Gottikere",
+            "Huliyurdurga",
+            "Kothigere",
+            "Kunigal Rural",
+            "Markonahalli",
+            "Modur",
+            "Paduvalapatna",
+            "Santhemavathur",
+            "Yediyur"
+          ]
+        },
+        {
+          "talukName": "Madhugiri",
+          "hoblis": [
+            "Badavanahalli",
+            "Dodderi",
+            "Kasaba",
+            "Kodigenahalli",
+            "Midigeshi",
+            "Puravara"
+          ],
+          "gramPanchayats": [
+            "Badavanahalli",
+            "Bhaktharahalli",
+            "Bidaloti",
+            "Bijjawara",
+            "Chinya",
+            "Dodderi",
+            "Hosakere",
+            "I.D. Halli",
+            "Kavanadala",
+            "Kodigenahalli",
+            "Madhugiri Rural",
+            "Midigeshi",
+            "Puravara",
+            "Sravandahalli"
+          ]
+        },
+        {
+          "talukName": "Pavagada",
+          "hoblis": [
+            "Hosakote",
+            "Kasaba",
+            "Nagalamadike",
+            "Nidagal",
+            "Y.N. Hosakote"
+          ],
+          "gramPanchayats": [
+            "Arasikere",
+            "Channakeshavapura",
+            "Doddaennegere",
+            "Gundlahalli",
+            "Hosakote",
+            "Mangalavada",
+            "Nagalamadike",
+            "Nidagal",
+            "Pavagada Rural",
+            "Ponnasamudra",
+            "Thirumani",
+            "Y.N. Hosakote"
+          ]
+        },
+        {
+          "talukName": "Sira",
+          "hoblis": [
+            "Bukkapatna",
+            "Gowdagere",
+            "Huliyurudurga",
+            "Kallambella",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Badavanahalli",
+            "Baraguru",
+            "Bukkapatna",
+            "Changavara",
+            "Chirathahalli",
+            "Dwaralu",
+            "Gowdagere",
+            "Huliyurudurga",
+            "Kallambella",
+            "Madalur",
+            "Nadavur",
+            "Pattanayakanahalli",
+            "Sira Rural",
+            "Tavarekere"
+          ]
+        },
+        {
+          "talukName": "Tiptur",
+          "hoblis": [
+            "Honnavalli",
+            "Kasaba",
+            "Kibbanahalli",
+            "Nonavinakere"
+          ],
+          "gramPanchayats": [
+            "Albur",
+            "Bilikere",
+            "Echanoor",
+            "Halkurike",
+            "Honnavalli",
+            "Kibbanahalli",
+            "Konehalli",
+            "Mathighatta",
+            "Nonavinakere",
+            "Sartavalli",
+            "Tiptur Rural",
+            "Vighnasante"
+          ]
+        },
+        {
+          "talukName": "Tumakuru",
+          "hoblis": [
+            "Bellavi",
+            "Gulur",
+            "Hebbur",
+            "Kasaba",
+            "Kora",
+            "Urdigere"
+          ],
+          "gramPanchayats": [
+            "Arakere",
+            "Areyur",
+            "Beladhara",
+            "Bellavi",
+            "Bheemasandra",
+            "Bugudanahalli",
+            "Chandagalu",
+            "Devarayapatna",
+            "Dibbur",
+            "Doddanaravangala",
+            "Gollahalli",
+            "Gulur",
+            "Hebbur",
+            "Hejjige",
+            "Hirehalli",
+            "Honnudike",
+            "Kora",
+            "Mallasandra",
+            "Melekote",
+            "Nagavalli",
+            "Nidige",
+            "Oorukere",
+            "Seethakal",
+            "Sompura",
+            "Swandenahalli",
+            "Tumakuru Rural",
+            "Urdigere"
+          ]
+        },
+        {
+          "talukName": "Turuvekere",
+          "hoblis": [
+            "Dandinasivara",
+            "Kasaba",
+            "Mayasandra",
+            "Sampige"
+          ],
+          "gramPanchayats": [
+            "Aremallanahalli",
+            "Banasandra",
+            "Dandinashivara",
+            "Dandinasivara",
+            "Gondihalli",
+            "Hulikere",
+            "Kanathur",
+            "Mayasandra",
+            "Muniyaur",
+            "Sampige",
+            "Turuvekere Rural"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Udupi",
+      "taluks": [
+        {
+          "talukName": "Karkala",
+          "hoblis": [
+            "Karkala"
+          ],
+          "gramPanchayats": [
+            "Ajekar",
+            "Bailoor",
+            "Belman",
+            "Borgal",
+            "Chara",
+            "Durga",
+            "Edu",
+            "Hejamadi",
+            "Hirgana",
+            "Inna",
+            "Kanthavara",
+            "Karkala Rural",
+            "Kowdoor",
+            "Kukkundoor",
+            "Mala",
+            "Mudaru",
+            "Mundkur",
+            "Nallur",
+            "Nitte",
+            "Palli",
+            "Renshala",
+            "Sanoor",
+            "Shirlalu"
+          ]
+        },
+        {
+          "talukName": "Kundapura",
+          "hoblis": [
+            "Kundapura",
+            "Vandse"
+          ],
+          "gramPanchayats": [
+            "Ajjari",
+            "Alooru",
+            "Amparu",
+            "Asodu",
+            "Balkur",
+            "Basruru",
+            "Beejadi",
+            "Belooru",
+            "Gujjadi",
+            "Haladi",
+            "Hathikudru",
+            "Hengavalli",
+            "Hombadi-Mandadi",
+            "Japthi",
+            "Kallagara",
+            "Kandluru",
+            "Kavradi",
+            "Koni",
+            "Koteshwara",
+            "Kumbhashi",
+            "Siddapura",
+            "Tallur",
+            "Vandse"
+          ]
+        },
+        {
+          "talukName": "Udupi",
+          "hoblis": [
+            "Udupi"
+          ],
+          "gramPanchayats": [
+            "Alevoor",
+            "Ambalpadi",
+            "Badagubettu",
+            "Badanidiyur",
+            "Bairampalli",
+            "Cherkady",
+            "Handadi",
+            "Havanje",
+            "Heroor",
+            "Kadekar",
+            "Kalyanapura",
+            "Kelarkalabettu",
+            "Kemmannu",
+            "Kodi",
+            "Kurkalu",
+            "Neelavara",
+            "Perampalli",
+            "Tenkanidiyur",
+            "Udyavara",
+            "Yenagudde"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Uttara Kannada",
+      "taluks": [
+        {
+          "talukName": "Ankola",
+          "hoblis": [
+            "Hattikeri",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Agsur",
+            "Avarsa",
+            "Balse",
+            "Bhavikeri",
+            "Hattikeri",
+            "Kanagil",
+            "Shedikuli",
+            "Shirur",
+            "Vandige"
+          ]
+        },
+        {
+          "talukName": "Bhatkal",
+          "hoblis": [
+            "Kasaba",
+            "Shirali"
+          ],
+          "gramPanchayats": [
+            "Bailur",
+            "Belke",
+            "Bengre",
+            "Bhatkal Rural",
+            "Heble",
+            "Kaikini",
+            "Mavalli",
+            "Murdeshwar",
+            "Muttalli",
+            "Shirali",
+            "Yalvadikavoor"
+          ]
+        },
+        {
+          "talukName": "Haliyal",
+          "hoblis": [
+            "Kasaba",
+            "Tergaon"
+          ],
+          "gramPanchayats": [
+            "Ambikanagar",
+            "Bhagavati",
+            "Buzurkanchanalli",
+            "Dandeli Rural",
+            "Gundoli",
+            "Havagi",
+            "Murkwad",
+            "Sambrani",
+            "Tergaon"
+          ]
+        },
+        {
+          "talukName": "Honnavar",
+          "hoblis": [
+            "Kasaba",
+            "Manki"
+          ],
+          "gramPanchayats": [
+            "Arolli",
+            "Gersoppa",
+            "Gunavante",
+            "Haldipur",
+            "Herangadi",
+            "Idagunji",
+            "Karki",
+            "Kasaragod",
+            "Manki",
+            "Mugwa",
+            "Navilgon"
+          ]
+        },
+        {
+          "talukName": "Joida",
+          "hoblis": [
+            "Kasaba",
+            "Supa"
+          ],
+          "gramPanchayats": [
+            "Anmod",
+            "Asuli",
+            "Castlerock",
+            "Joida Rural",
+            "Kumbeli",
+            "Pradhani",
+            "Ramnagar",
+            "Supa",
+            "Ulavi"
+          ]
+        },
+        {
+          "talukName": "Karwar",
+          "hoblis": [
+            "Asnoti",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Amadalli",
+            "Asnoti",
+            "Baad",
+            "Chendia",
+            "Gotegali",
+            "Hankon",
+            "Kadra",
+            "Kinnar",
+            "Majali",
+            "Mudgeri",
+            "Shirwad"
+          ]
+        },
+        {
+          "talukName": "Kumta",
+          "hoblis": [
+            "Gokarna",
+            "Hiregutti",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Aghashini",
+            "Bargi",
+            "Dhareshwar",
+            "Divgi",
+            "Gokarna",
+            "Haldipur",
+            "Hiregutti",
+            "Kallabbe",
+            "Mirjan",
+            "Santagal",
+            "Valgalli"
+          ]
+        },
+        {
+          "talukName": "Mundgod",
+          "hoblis": [
+            "Kasaba",
+            "Pala"
+          ],
+          "gramPanchayats": [
+            "Bedkani",
+            "Bharathnalli",
+            "Chiguralli",
+            "Hungund",
+            "Katur",
+            "Malgi",
+            "Mundgod Rural",
+            "Pala",
+            "Salgaon"
+          ]
+        },
+        {
+          "talukName": "Siddapur",
+          "hoblis": [
+            "Bilgi",
+            "Harsikatta",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Aralgod",
+            "Bidanur",
+            "Bilgi",
+            "Harsikatta",
+            "Heggarane",
+            "Hosal",
+            "Itgi",
+            "Kansur",
+            "Kavalikoppa",
+            "Tyagli"
+          ]
+        },
+        {
+          "talukName": "Sirsi",
+          "hoblis": [
+            "Banavasi",
+            "Kasaba",
+            "Sampkhand"
+          ],
+          "gramPanchayats": [
+            "Amminalli",
+            "Bakkal",
+            "Banavasi",
+            "Bisalkoppa",
+            "Dasankoppa",
+            "Devnalli",
+            "Hulekal",
+            "Isaloor",
+            "Kallal",
+            "Sampkhand",
+            "Sugavi"
+          ]
+        },
+        {
+          "talukName": "Yellapur",
+          "hoblis": [
+            "Kasaba",
+            "Manchikeri"
+          ],
+          "gramPanchayats": [
+            "Anandapur",
+            "Chandguli",
+            "Dehalli",
+            "Idgundi",
+            "Kannigeri",
+            "Kirwatti",
+            "Manchikeri",
+            "Nandolli",
+            "Umachagi"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Vijayanagara",
+      "taluks": [
+        {
+          "talukName": "Hadagali",
+          "hoblis": [
+            "Hadagali",
+            "Hirehadagali",
+            "Ittigi"
+          ],
+          "gramPanchayats": [
+            "Devagondanahalli",
+            "Hirehadagali",
+            "Holagundi",
+            "Huvina Hadagali Rural",
+            "Ittigi",
+            "Kombali",
+            "Magala",
+            "Mylara",
+            "Navali",
+            "Sogi"
+          ]
+        },
+        {
+          "talukName": "Hagaribommanahalli",
+          "hoblis": [
+            "Hagaribommanahalli",
+            "Tambrahalli"
+          ],
+          "gramPanchayats": [
+            "Ambali",
+            "Bannihatti",
+            "Chilagodu",
+            "Hampasagara",
+            "Kotekal",
+            "Malvi",
+            "Morab",
+            "Muthugodu",
+            "Tambrahalli",
+            "Vallabhapura"
+          ]
+        },
+        {
+          "talukName": "Harapanahalli",
+          "hoblis": [
+            "Arasikere",
+            "Chigateri",
+            "Harapanahalli",
+            "Teligi"
+          ],
+          "gramPanchayats": [
+            "Arasanahalu",
+            "Belliganoor",
+            "Bennihalli",
+            "Chigateri",
+            "Chirastahalli",
+            "Gundagatti",
+            "Halavagalu",
+            "Harapanahalli Rural",
+            "Hulikatte",
+            "Kanchikeri",
+            "Kulikatte",
+            "Kuruvathi",
+            "Laxmipura",
+            "Madapura",
+            "Mathihalli",
+            "Muttigi",
+            "Nandibevoor",
+            "Niluvangi",
+            "Punabhagatta",
+            "Sasvihalli",
+            "Shrungarathota",
+            "Teligi",
+            "Togarikatte",
+            "Uchangidurga"
+          ]
+        },
+        {
+          "talukName": "Hosapete",
+          "hoblis": [
+            "Hosapete",
+            "Kamalapura",
+            "Mariyammanahalli"
+          ],
+          "gramPanchayats": [
+            "Bukkasagara",
+            "Byluvaddigeri",
+            "Chitawadagi",
+            "Danapur",
+            "Gadiganur",
+            "Kallahalli",
+            "Malapanagudi",
+            "Nagenahalli",
+            "Papinayakanahalli",
+            "Venkatapura"
+          ]
+        },
+        {
+          "talukName": "Kotturu",
+          "hoblis": [
+            "Kotturu"
+          ],
+          "gramPanchayats": [
+            "Alur",
+            "Ayyanahalli",
+            "K. Ayyanahalli",
+            "Kotturu Rural",
+            "Ujjini"
+          ]
+        },
+        {
+          "talukName": "Kudligi",
+          "hoblis": [
+            "Hosahalli",
+            "Kudligi"
+          ],
+          "gramPanchayats": [
+            "Ambali",
+            "Banavikal",
+            "Choranur",
+            "Gudekote",
+            "Hulikal",
+            "Kudligi Rural",
+            "Moraba"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Vijayapura",
+      "taluks": [
+        {
+          "talukName": "Basavana Bagewadi",
+          "hoblis": [
+            "Kasaba",
+            "Kolhar",
+            "Managuli",
+            "Muthagi"
+          ],
+          "gramPanchayats": [
+            "Arshangi",
+            "Basavana Bagewadi Rural",
+            "Bisalakoppa",
+            "Byakod",
+            "Dindawar",
+            "Golasangi",
+            "Huvin Hipparagi",
+            "Kolhar",
+            "Managuli",
+            "Muthagi",
+            "Nidagundi",
+            "Vandal",
+            "Yalwar"
+          ]
+        },
+        {
+          "talukName": "Indi",
+          "hoblis": [
+            "Agarkhed",
+            "Atharga",
+            "Ballolli",
+            "Kasaba",
+            "Salotagi"
+          ],
+          "gramPanchayats": [
+            "Agarkhed",
+            "Atharga",
+            "Ballolli",
+            "Bhairunagi",
+            "Chadchan",
+            "Halasangi",
+            "Hattalli",
+            "Horti",
+            "Indi Rural",
+            "Lachyan",
+            "Nimbal",
+            "Salotagi",
+            "Shiradon",
+            "Tamba",
+            "Zalaki"
+          ]
+        },
+        {
+          "talukName": "Muddebihal",
+          "hoblis": [
+            "Kasaba",
+            "Nalatwad",
+            "Tangadagi"
+          ],
+          "gramPanchayats": [
+            "Alur",
+            "Araladinni",
+            "Basarkod",
+            "Bidarkundi",
+            "Dhavalgi",
+            "Hagargund",
+            "Hirur",
+            "Hulagbal",
+            "Muddebihal Rural",
+            "Nalatwad",
+            "Tangadagi",
+            "Yarzeri"
+          ]
+        },
+        {
+          "talukName": "Sindagi",
+          "hoblis": [
+            "Almel",
+            "Devarahipparagi",
+            "Golageri",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Almel",
+            "Balaganur",
+            "Bandal",
+            "Byakod",
+            "Chandakavathe",
+            "Devarahipparagi",
+            "Devur",
+            "Golageri",
+            "Kalkeri",
+            "Kannolli",
+            "Moratagi",
+            "Sindgi Rural",
+            "Yaragal"
+          ]
+        },
+        {
+          "talukName": "Vijayapura",
+          "hoblis": [
+            "Babaleshwar",
+            "Kasaba",
+            "Nagathan",
+            "Tikota"
+          ],
+          "gramPanchayats": [
+            "Aliabad",
+            "Babaleshwar",
+            "Babanagar",
+            "Gunadal",
+            "Hegadihal",
+            "Honnutagi",
+            "Jumnal",
+            "Kakhandaki",
+            "Kambagi",
+            "Kumatagi",
+            "Nagathan",
+            "Sarawad",
+            "Shivangi",
+            "Tikota",
+            "Torangal"
+          ]
+        }
+      ]
+    },
+    {
+      "districtName": "Yadgir",
+      "taluks": [
+        {
+          "talukName": "Shahapur",
+          "hoblis": [
+            "Doranahalli",
+            "Gogi",
+            "Hayyal B",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Bennur",
+            "Chamnal",
+            "Doranahalli",
+            "Gogi",
+            "Gonal",
+            "Hayyal B",
+            "Hothpet",
+            "Kurkunda",
+            "Madanaparthi",
+            "Naikal",
+            "Rastapur",
+            "Sagar",
+            "Shahapur Rural",
+            "Sirwal",
+            "Wadagera"
+          ]
+        },
+        {
+          "talukName": "Shorapur",
+          "hoblis": [
+            "Hunasagi",
+            "Kakkera",
+            "Kasaba",
+            "Kembhavi"
+          ],
+          "gramPanchayats": [
+            "Amingad",
+            "Bailkuntal",
+            "Devapur",
+            "Hunasagi",
+            "Kakkera",
+            "Kembhavi",
+            "Kheb",
+            "Kodekal",
+            "Narayanapur",
+            "Rajankollur",
+            "Rukmapur",
+            "Shorapur Rural",
+            "Yediyapur"
+          ]
+        },
+        {
+          "talukName": "Yadgir",
+          "hoblis": [
+            "Balichakra",
+            "Gurmitkal",
+            "Hattikuni",
+            "Kasaba"
+          ],
+          "gramPanchayats": [
+            "Anpur",
+            "Balichakra",
+            "Bandalli",
+            "Bhimalli",
+            "Chandriki",
+            "Gajarkot",
+            "Gurmitkal",
+            "Hattikuni",
+            "Kadechoor",
+            "Putpak",
+            "Saidapur",
+            "Shatakempalli",
+            "Yadgir Rural",
+            "Yelheri"
+          ]
+        }
+      ]
+    }
+  ]
+}
